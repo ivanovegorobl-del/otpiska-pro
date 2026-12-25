@@ -5,6 +5,9 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Отписка.Про — Как отменить любую подписку в 1 клик + напоминалка",
   description: "Прямые ссылки на отмену подписок (Яндекс Плюс, Кинопоиск, СберПрайм, Иви, Wink, Ozon, ChatGPT), пошаговые инструкции и быстрое напоминание в календарь или Telegram.",
+  verification: {
+    yandex: "b31b7321031d9e73",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
