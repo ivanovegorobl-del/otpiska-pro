@@ -156,25 +156,3 @@ export const SERVICES: SubService[] = [
     ]
   }
 ];
-Используйте код с осторожностью.
-
-Файл 2: Общий каркас сайта и SEO (app/layout.tsx)
-
-• Имя файла: app/layout.tsx
-• Код:
-tsx
-import type { Metadata } from "next";
-import Link from "next/link";
-import "./globals.css";
-
-export const metadata: Metadata = {
-  title: "Отписка.Про — Как отменить любую подписку в 1 клик + напоминалка",
-  description: "Прямые ссылки на отмену подписок (Яндекс Плюс, Кинопоиск, СберПрайм, Иви, Wink, Ozon, ChatGPT), пошаговые инструкции и быстрое напоминание в календарь или Telegram.",
-};
-
-export default function RootLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <html lang="ru">
-      <body className="min-h-screen flex flex-col bg-zinc-950 text-zinc-100 antialiased">
-        <header className="border-b border-zinc-800 bg-zinc-900/70 backdrop-blur sticky top-0 z-50">
-          <div className="max-w-5xl mx-auto px
